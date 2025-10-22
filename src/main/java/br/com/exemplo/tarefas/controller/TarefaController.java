@@ -24,7 +24,7 @@ public class TarefaController {
     }
 
     @GetMapping("/{id}")
-    public TarefaResponse buscar(@PathVariable Long id) {
+    public TarefaResponse buscar(@PathVariable("id") Long id) {
         Tarefa t = service.buscar(id);
         return new TarefaResponse(t.getId(), t.getTitulo(), t.getStatus());
     }
@@ -36,19 +36,19 @@ public class TarefaController {
         return new TarefaResponse(t.getId(), t.getTitulo(), t.getStatus());
     }
 
-    @PutMapping("/<built-in function id>")
-    public TarefaResponse atualizar(@PathVariable Long id, @RequestBody @Valid TarefaRequest req) {
+    @PutMapping("/{id}")
+    public TarefaResponse atualizar(@PathVariable("id") Long id, @RequestBody @Valid TarefaRequest req) {
         Tarefa t = service.atualizar(id, req);
         return new TarefaResponse(t.getId(), t.getTitulo(), t.getStatus());
     }
 
-    @PatchMapping("/<built-in function id>")
-    public TarefaResponse patch(@PathVariable Long id, @RequestBody @Valid TarefaPatchRequest req) {
+    @PatchMapping("/{id}")
+    public TarefaResponse patch(@PathVariable("id") Long id, @RequestBody @Valid TarefaPatchRequest req) {
         Tarefa t = service.patch(id, req);
         return new TarefaResponse(t.getId(), t.getTitulo(), t.getStatus());
     }
 
-    @DeleteMapping("/<built-in function id>")
+    @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void remover(@PathVariable Long id) { service.remover(id); }
+    public void remover(@PathVariable("id") Long id) { service.remover(id); }
 }
