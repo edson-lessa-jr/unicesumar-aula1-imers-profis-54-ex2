@@ -1,0 +1,9 @@
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\controller\TarefaController.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\dto\TarefaPatchRequest.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\dto\TarefaRequest.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\dto\TarefaResponse.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\infra\ApiExceptionHandler.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\model\Tarefa.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\repository\TarefaRepository.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\service\TarefaService.java
+C:\Users\junior\IdeaProjects\imersão\ex02-mini-caso-lista-de-tarefas\src\main\java\br\com\exemplo\tarefas\TarefasApplication.java

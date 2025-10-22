@@ -1,0 +1,82 @@
+{
+  "info": {
+    "name": "Mini–Caso Lista de Tarefas (Clean)",
+    "_postman_id": "5e58b0d8-3f6a-4e26-a0d1-2d4f816e0001",
+    "description": "Coleção para testar a API de tarefas (sem Map.of/var).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar tarefas (paginado)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/tarefas?page=0&size=5&sort=titulo,asc"
+      }
+    },
+    {
+      "name": "Buscar por ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/tarefas/1"
+      }
+    },
+    {
+      "name": "Criar tarefa",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"titulo\":\"Estudar REST\",\"status\":\"ABERTA\"}"
+        },
+        "url": "http://localhost:8080/tarefas"
+      }
+    },
+    {
+      "name": "Atualizar (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"titulo\":\"Revisar MVC\",\"status\":\"CONCLUIDA\"}"
+        },
+        "url": "http://localhost:8080/tarefas/1"
+      }
+    },
+    {
+      "name": "Parcial (PATCH)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"status\":\"CONCLUIDA\"}"
+        },
+        "url": "http://localhost:8080/tarefas/1"
+      }
+    },
+    {
+      "name": "Remover",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/tarefas/1"
+      }
+    }
+  ]
+}

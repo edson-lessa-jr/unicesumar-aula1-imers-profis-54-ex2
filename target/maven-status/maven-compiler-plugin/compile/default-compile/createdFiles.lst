@@ -1,0 +1,10 @@
+br\com\exemplo\tarefas\dto\TarefaRequest.class
+br\com\exemplo\tarefas\dto\TarefaPatchRequest.class
+br\com\exemplo\tarefas\model\Tarefa.class
+br\com\exemplo\tarefas\TarefasApplication.class
+br\com\exemplo\tarefas\model\Tarefa$Status.class
+br\com\exemplo\tarefas\controller\TarefaController.class
+br\com\exemplo\tarefas\repository\TarefaRepository.class
+br\com\exemplo\tarefas\service\TarefaService.class
+br\com\exemplo\tarefas\dto\TarefaResponse.class
+br\com\exemplo\tarefas\infra\ApiExceptionHandler.class
